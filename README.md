@@ -1,6 +1,10 @@
 # 🎓 AI Foundation Workshop - Interactive Notebooks
 
+![AI Bootcamp Open Graph preview](https://www.learnwithparam.com/ai-bootcamp/opengraph-image)
+
 Welcome to the AI Foundation Workshop! This hands-on learning experience will teach you how to build real AI applications using Python and modern AI models.
+
+> Regional pricing is available for eligible learners, with discounts of up to 60% in supported regions. Start here: https://www.learnwithparam.com/ai-bootcamp
 
 ## 🌟 What You'll Learn
 
