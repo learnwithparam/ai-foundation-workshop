@@ -1,6 +1,6 @@
 # AI Foundation Workshop - Interactive Notebooks
 
-Welcome to the AI Foundation Workshop! This hands-on learning experience will teach you how to build real AI applications using Python and modern AI models.
+Interactive notebooks teaching how to build AI applications with Python and modern models.
 
 **This is teaching material, not a product.** The bar is that a learner can clone it and run it.
 Optimise for a working first command and a clear error when something is missing, not for architecture.
