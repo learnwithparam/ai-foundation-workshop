@@ -1,0 +1,5 @@
+[[run]]
+name = "mcp-agent"
+command = ["python", "mcp_agent.py"]
+expect = "Called get_weather.*Answer:"
+timeout = 120

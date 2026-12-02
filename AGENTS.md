@@ -1,32 +1,29 @@
-# AI Foundation Workshop - Interactive Notebooks
+# AI foundation workshop
 
-Interactive notebooks teaching how to build AI applications with Python and modern models.
+Teaching notebooks for Python developers who are new to model APIs. A learner must be able to clone and run them.
 
-**This is teaching material, not a product.** The bar is that a learner can clone it and run it.
-Optimise for a working first command and a clear error when something is missing, not for architecture.
-
-## Running it
+## Commands
 
 ```bash
-make help
-make setup
-make install
-make dev
-make run
+make setup    # install packages and create .env
+make run      # open JupyterLab
+make check    # writing, code and settings rules
+make test     # every notebook and the tool loop with a fake model, no key
+make verify   # every notebook on real models, costs money
 ```
 
-All targets: `help`, `setup`, `install`, `dev`, `run`, `build`, `up`, `down`, `logs`, `shell`, `restart`, `validate`, `test`, `clean` ....
+## Layout
 
-Python project (`pyproject.toml`). Use the repo's own virtualenv; never install into the system
-interpreter.
+- `01-*.ipynb` to `06-*.ipynb`: the lessons, in order.
+- `llm.py`: the only place that calls a model.
+- `claude_strict.py`: makes strict tool schemas reach Claude.
+- `mcp_weather.py` and `mcp_agent.py`: the tool server and client for lesson 5.
+- `images/`: pictures for lesson 2, drawn by `scripts/draw_images.py`.
+- `tests/`: offline tests with a fake model.
 
 ## Rules
 
-- **Never break the first-run path.** A learner hitting an error in step one abandons the workshop.
-  If you change setup, run it from a clean clone before calling it done.
-- **Explanations belong in the README and in notebook prose**, not in long code comments. The code is
-  the lesson; it should read as the clearest version of the idea.
-- **No em dashes** in prose, per the house rules in
-  `/Users/param/.claude/skills/lwp-shared/house-rules.md`.
-- **Pin what you can.** A workshop that worked last term and breaks this term because an upstream
-  package moved is the most common failure here.
+- `llm.py`, `scripts/check.py`, `scripts/verify.py` and `.github/workflows/check.yml` are copies from the workshop kit. Do not edit them here.
+- Notebook outputs in git come only from `make verify`. Clear the outputs of any cell you run by hand.
+- Plain English: short sentences, everyday words, no em dashes.
+- Never break the first run. Run `make check` and `make test` after a change.
