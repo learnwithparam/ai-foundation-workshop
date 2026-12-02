@@ -24,6 +24,6 @@ make verify   # every notebook on real models, costs money
 ## Rules
 
 - `llm.py`, `scripts/check.py`, `scripts/verify.py` and `.github/workflows/check.yml` are copies from the workshop kit. Do not edit them here.
-- Save notebooks with no outputs.
+- Notebook outputs in git come only from `make verify`. Clear the outputs of any cell you run by hand.
 - Plain English: short sentences, everyday words, no em dashes.
 - Never break the first run. Run `make check` and `make test` after a change.

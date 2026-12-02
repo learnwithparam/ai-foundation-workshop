@@ -80,6 +80,10 @@ flowchart LR
   Agent <--> Server[mcp_weather.py tool server]
 ```
 
+A real run of lesson 4. The model asks for the weather and a search at once, then does the math:
+
+![A real run of lesson 4. The model asks for the weather and a search at once, then does the math](docs/images/tool-calls.png)
+
 ## Lessons
 | File | Lesson | What you build |
 | --- | --- | --- |
