@@ -27,16 +27,9 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Docker
-.dockerignore
-
 # Logs
 *.log
 
 # Temporary files
 *.tmp
 .cache/
-
-# Python scripts (keep only notebooks)
-fix_async.py
-add_colab_secrets.py

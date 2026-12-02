@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" role="img" aria-label="Six notebooks send requests through llm.py to a model" font-family="Helvetica, Arial, sans-serif" font-size="16">
+  <rect width="780" height="330" rx="12" fill="#ffffff"/>
+  <g fill="#eef6f1" stroke="#2f6f57" stroke-width="1.5">
+    <rect x="20" y="20" width="250" height="40" rx="8"/>
+    <rect x="20" y="70" width="250" height="40" rx="8"/>
+    <rect x="20" y="120" width="250" height="40" rx="8"/>
+    <rect x="20" y="170" width="250" height="40" rx="8"/>
+    <rect x="20" y="220" width="250" height="40" rx="8"/>
+    <rect x="20" y="270" width="250" height="40" rx="8"/>
+  </g>
+  <g fill="#1f2933">
+    <text x="36" y="46">01 Text and chat</text>
+    <text x="36" y="96">02 Pictures and text</text>
+    <text x="36" y="146">03 Structured outputs</text>
+    <text x="36" y="196">04 Tools</text>
+    <text x="36" y="246">05 MCP</text>
+    <text x="36" y="296">06 Reasoning</text>
+  </g>
+  <g stroke="#7b8794" stroke-width="1.5" fill="none">
+    <path d="M270 40 L370 165 M270 90 L370 165 M270 140 L370 165 M270 190 L370 165 M270 240 L370 165 M270 290 L370 165"/>
+    <path d="M500 165 L590 165"/>
+  </g>
+  <path d="M590 165 l-12 -7 v14 z" fill="#7b8794"/>
+  <rect x="370" y="135" width="130" height="60" rx="8" fill="#243447"/>
+  <text x="435" y="171" text-anchor="middle" fill="#ffffff" font-size="18">llm.py</text>
+  <rect x="590" y="135" width="170" height="60" rx="8" fill="#fdf3e1" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="675" y="171" text-anchor="middle" fill="#1f2933" font-size="18">A model API</text>
+</svg>
