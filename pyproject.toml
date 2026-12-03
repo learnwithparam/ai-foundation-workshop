@@ -3,7 +3,7 @@ name = "ai-foundation-workshop"
 version = "0.1.0"
 description = "Six notebooks on text, pictures, structured data, tools, MCP and reasoning with model APIs"
 readme = "README.md"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.11.5,<3.13"
 dependencies = [
     "jupyterlab>=4.6.6",
     "litellm>=1.111.1",
