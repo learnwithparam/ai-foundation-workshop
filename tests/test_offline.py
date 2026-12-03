@@ -22,7 +22,6 @@ sys.path[:0] = [str(ROOT), str(TESTS)]
 
 import llm  # noqa: E402
 
-import claude_strict  # noqa: E402, F401
 import fake_llm  # noqa: E402
 import mcp_agent  # noqa: E402
 
