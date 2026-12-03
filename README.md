@@ -99,7 +99,6 @@ Other files you will meet:
 | File | What it does |
 | --- | --- |
 | `llm.py` | The only place that calls a model |
-| `claude_strict.py` | Passes the strict setting of a tool on to Claude, because the library drops it |
 | `mcp_weather.py` | A weather tool server with made-up data |
 | `mcp_agent.py` | A client that lets a model use that server |
 | `scripts/draw_images.py` | Draws the pictures in `images/` |

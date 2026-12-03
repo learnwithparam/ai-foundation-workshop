@@ -16,7 +16,6 @@ make verify   # every notebook on real models, costs money
 
 - `01-*.ipynb` to `06-*.ipynb`: the lessons, in order.
 - `llm.py`: the only place that calls a model.
-- `claude_strict.py`: makes strict tool schemas reach Claude.
 - `mcp_weather.py` and `mcp_agent.py`: the tool server and client for lesson 5.
 - `images/`: pictures for lesson 2, drawn by `scripts/draw_images.py`.
 - `tests/`: offline tests with a fake model.
